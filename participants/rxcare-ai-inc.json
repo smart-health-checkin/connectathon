@@ -1,0 +1,36 @@
+{
+  "organization": "RxCare.ai Inc.",
+  "homepage": "https://rxcare.ai/",
+  "contacts": [
+    {
+      "name": "Gustavius Smith",
+      "github": "Rxcare2025",
+      "slack": "Gustavius Smith (AidenRx)",
+      "email": "gustavius@rxcare.ai"
+    },
+    {
+      "name": "John Nguyen",
+      "github": "trungntgcd17186",
+      "slack": "John Nguyen (AidenRx)",
+      "email": "john@rxcare.ai"
+    }
+  ],
+  "components": [
+    {
+      "id": "rxcare-ai-inc-aidenrx",
+      "role": "native-wallet",
+      "name": "AidenRx",
+      "status": "not-yet",
+      "platforms": [
+        "ios",
+        "android"
+      ],
+      "access": "install",
+      "description": "Health plan navigation app by RxCare.ai Inc. Patients share their health data with the clinic at check-in.",
+      "installUrl": "https://testflight.apple.com/join/jjkwDWFj",
+      "requirements": "iPhone with iOS 16.4 or later",
+      "testPatient": "Synthetic Medicare Advantage member: demographics, current plan, medications, a drug allergy, chronic conditions, vaccines and pharmacies, plus all 15 intake forms filled in (reason for visit, visit safety, medications, allergies, medical and family history, lifestyle, contact and insurance, PHQ-9, GAD-7, falls, vaccines, 3-part Annual Wellness Visit HRA) and a note. No real patient data.",
+      "notes": "iOS: install from the TestFlight link. Message us on Slack #kill-the-clipboard for a test account with synthetic data, or for an Android build; never sign in with real health plan credentials. Today AidenRx shares a SMART Health Link: the patient shows a QR code (valid 15 minutes) or sends a link (1, 24 or 48 hours). The patient picks what to share: demographics (always), medications, allergies, conditions, vaccines, current plan, pharmacies, doctors (not for Medicare Advantage), any of 15 filled-in FHIR questionnaires, and notes. PHQ-9 and GAD-7 are only shared when the patient ticks them; claims history is never shared. Support for the phone's wallet picker is in progress, so the app does not yet appear when a Verifier page asks for a wallet."
+    }
+  ]
+}
