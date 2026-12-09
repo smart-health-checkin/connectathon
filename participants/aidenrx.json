@@ -1,0 +1,33 @@
+{
+  "organization": "AidenRx",
+  "homepage": "https://aidenrx.com",
+  "contacts": [
+    {
+      "name": "Gustavius Smith",
+      "github": "Rxcare2025",
+      "slack": "Gustavius Smith (AidenRx)",
+      "email": "gustavius@rxcare.ai"
+    },
+    {
+      "name": "John Nguyen",
+      "github": "trungntgcd17186",
+      "slack": "John Nguyen",
+      "email": "john@rxcare.ai"
+    }
+  ],
+  "components": [
+    {
+      "id": "aidenrx-aidenrx-connectathon-wallet",
+      "role": "web-wallet",
+      "name": "AidenRx Connectathon Wallet",
+      "status": "not-yet",
+      "target": "tab",
+      "description": "AidenRx is a patient-facing web wallet from RxCare.ai Inc. for SMART Health Check-in. The Connectathon demo lets testers review what a clinic requests and choose what to share using a synthetic patient profile. It demonstrates sharing FHIR records and signed SMART Health Cards for insurance and immunizations.",
+      "walletUrl": "https://api-staging.aidenrx.com/connectathon-wallet",
+      "notes": "In SMART Testing EHR, select a request and open AidenRx Connectathon Wallet. Choose Demo profile, review the requested items, then select Share. Start with Share records, Insurance card, or Immunization Health Card. Use synthetic data only.",
+      "testPatient": "Demo profile (synthetic test data)",
+      "iconUrl": "https://aidenrx.com/assets/aidenrx-wordmark-sm.png",
+      "homepage": "https://aidenrx.com"
+    }
+  ]
+}
